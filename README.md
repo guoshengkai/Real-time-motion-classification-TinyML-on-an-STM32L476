@@ -25,11 +25,3 @@ travel of the fast movement. Their median X-axis RMS values were then
 nearly equal, although their dominant frequencies remained about 1 Hz
 and 4 Hz.
 
-The original classifier recognised 20 of 54 fast windows in this challenge.
-This led to a two-stage design: first detect movement, then classify its
-pace. The revised classifier recognised all 54 fast windows on replay of
-the same recording, which had informed the redesign. In a separate live
-board test, I observed the displayed label follow changes in motion.
-
-[Experiment, figures and reproduction steps](docs/experiment.md) ·
-[Raw recordings](data/) · [Python training and replay script](training/replay.py)
