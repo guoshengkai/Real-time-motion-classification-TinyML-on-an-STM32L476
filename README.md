@@ -2,6 +2,9 @@
 Real-time motion classification on STM32L476 using an ADXL356 accelerometer, with recorded data, reproducible training and embedded C inference.
 Real-time motion classification on an STM32L476
 
+Hardware: STM32L476 MCU (Nucleo-L476RG development kit board), EVAL-ADXL356CZ 3D accelerometer, ATK-BLE05 BLE module used for wireless data transmission.
+L476_20260513_ADC is the real-time diagnosis MCU code, and "main_adxl356_capture.c" is the main.c code used in training data collection.
+
 A NUCLEO-L476RG classifies a moving wooden board as **still**, **slow** or **fast** from an ADXL356 accelerometer. Its C classifier runs on the MCU, evaluates roughly two seconds of X-axis data and updates the label every half second. The sensor was mounted in a fixed orientation and movement was mainly along X.
 The question was whether the board could recognise *pace* when a fast movement became weaker than usual. Answering it required both a record of what the sensor measured and a way to test the result on new physical movements.
 
