@@ -8,7 +8,6 @@ L476_20260513_ADC is the real-time diagnosis MCU code, and "main_adxl356_capture
 A NUCLEO-L476RG classifies a moving wooden board as **still**, **slow** or **fast** from an ADXL356 accelerometer. Its C classifier runs on the MCU, evaluates roughly two seconds of X-axis data and updates the label every half second. The sensor was mounted in a fixed orientation and movement was mainly along X.
 The question was whether the board could recognise *pace* when a fast movement became weaker than usual. Answering it required both a record of what the sensor measured and a way to test the result on new physical movements.
 
-![Offline training and on-device inference workflow](docs/workflow.png)
 
 Stage | Input and operation | Output |
 | --- | --- | --- |
