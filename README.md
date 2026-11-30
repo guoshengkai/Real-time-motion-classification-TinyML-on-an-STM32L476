@@ -17,7 +17,7 @@ Stage | Input and operation | Output |
 | Classify on the NUCLEO-L476RG | Feed 108 consecutive X samples to the C classifier. Advance by 27 new samples per prediction. | A line containing `still`, `slow` or `fast` every 0.50 s after the initial window fills. USART2 feeds the PC and USART1 feeds the BLE module.
 
 ## Training and experimental results
-
+ADXL356_recordings_01_03.zip is training data set.
 The capture firmware produced nine labelled accelerometer recordings.
 To test whether the classifier could recognise pace when motion strength
 changed, I increased the travel of the slow movement and shortened the
